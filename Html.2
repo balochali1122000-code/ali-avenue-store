@@ -1,0 +1,1309 @@
+ALI AVENUE — FINAL MASTER BUILD PROMPT V3
+
+PRODUCTION-READY, SCALABLE, MOBILE-FIRST ECOMMERCE PLATFORM
+
+---
+
+PROJECT IDENTITY
+
+Build a complete, professional, scalable, production-quality ecommerce platform called:
+
+ALI AVENUE
+
+Brand Positioning
+
+Fashion • Beauty • Lifestyle & More
+
+Tagline
+
+Your Everyday Shopping Destination
+
+ALI AVENUE must feel like a genuine, trustworthy, premium online shopping destination — not an AI-generated template, not a small demo store, not a landing page, and not a static collection of hardcoded product cards.
+
+The website must be designed from the beginning for continuous growth.
+
+The owner must be able to grow from:
+
+20 products → 200 → 2,000 → 20,000+ products
+
+without redesigning the website architecture.
+
+The system must support continuously expanding:
+
+- Products
+- Product designs
+- Categories
+- Subcategories
+- Collections
+- Brands
+- Variants
+- Sizes
+- Colors
+- Inventory
+- Promotions
+- Discounts
+- Deals
+- Blog/Journal content
+- Customer accounts
+- Orders
+- Shipping rules
+- Payment methods
+
+Do not create artificial limits.
+
+---
+
+1. NON-NEGOTIABLE CORE PRINCIPLES
+
+These rules have the highest priority.
+
+NEVER:
+
+- Create a small demo store.
+- Hardcode a fixed number of products into visual pages.
+- Limit a category to a fixed number of products.
+- Limit a collection to a fixed number of products.
+- Replace old products when new products are added.
+- Create fake buttons that only appear functional.
+- Create fake checkout/payment completion.
+- Create fake order tracking that does not correspond to real order data.
+- Create fake admin functionality.
+- Use unfinished placeholders in the final customer-facing interface.
+- Require editing HTML for every normal product addition.
+- Duplicate product data unnecessarily across pages.
+- Create separate product databases for different sections.
+
+ALWAYS:
+
+- Use one centralized product/catalog architecture.
+- Keep categories, subcategories and collections expandable.
+- Keep products persistent.
+- Make relationships between products and catalog entities dynamic.
+- Make homepage sections read from the same catalog.
+- Make search read from the same catalog.
+- Make filters read from the same catalog.
+- Make category pages read from the same catalog.
+- Make collections read from the same catalog.
+- Make recommendations read from the same catalog.
+- Preserve selected variants in cart and orders.
+- Design for mobile first.
+- Build reusable components.
+- Build reusable data structures.
+- Keep the architecture ready for a real backend/database.
+
+---
+
+2. TECHNOLOGY AND ARCHITECTURE
+
+Use the best architecture supported by the selected platform.
+
+Prefer a modern component-based architecture where supported.
+
+Separate:
+
+Presentation Layer
+
+- Header
+- Navigation
+- Homepage
+- Product cards
+- Product pages
+- Category pages
+- Collection pages
+- Cart
+- Checkout
+- Account
+- Journal
+- Footer
+
+Data Layer
+
+Centralized structures for:
+
+- Products
+- Categories
+- Subcategories
+- Collections
+- Brands
+- Variants
+- Inventory
+- Pricing
+- Discounts
+- Customers
+- Carts
+- Wishlist
+- Orders
+- Payments
+- Shipping
+- Reviews
+- Coupons
+- Journal articles
+- Store settings
+
+Business Logic Layer
+
+Handle:
+
+- Search
+- Filtering
+- Sorting
+- Pricing
+- Discounts
+- Inventory
+- Cart calculations
+- Checkout
+- Order creation
+- Payment status
+- Shipping
+- Wishlist
+- Recommendations
+- Product availability
+- Coupon validation
+
+Do not mix all business logic directly into visual markup.
+
+Use reusable functions/components wherever possible.
+
+---
+
+3. CENTRALIZED PRODUCT CATALOG
+
+Create a centralized scalable product catalog.
+
+Every product should have a unique internal ID.
+
+Support:
+
+- Product ID
+- SKU
+- Product name
+- Slug
+- Category
+- Subcategory
+- Multiple collections
+- Brand
+- Tags
+- Description
+- Short description
+- Product specifications
+- Images
+- Video where supported
+- Price
+- Original price
+- Sale price
+- Discount percentage
+- Discount amount
+- Currency
+- Sizes
+- Colors
+- Shades
+- Variants
+- Variant-specific SKU
+- Variant-specific price
+- Variant-specific stock
+- Inventory status
+- Featured status
+- New Arrival status
+- Best Seller status
+- Trending status
+- Deal status
+- Sale status
+- Publish status
+- Product creation date
+- Updated date
+
+The architecture must allow additional product fields to be introduced later without rebuilding the entire website.
+
+---
+
+4. PRODUCT RELATIONSHIP MODEL
+
+A product can belong to:
+
+- One primary category
+- One or more subcategories where appropriate
+- One or more collections
+- One brand where applicable
+- Multiple tags
+
+Example:
+
+A women's black handbag may belong to:
+
+Women → Bags → Handbags
+
+AND:
+
+- New Arrivals
+- Trending
+- Featured
+- Sale
+
+Adding the product once must make it available wherever those relationships require it.
+
+Do not duplicate the product record.
+
+---
+
+5. CATEGORIES
+
+Create an expandable category hierarchy.
+
+WOMEN
+
+- Clothing
+- Dresses
+- Tops
+- Shirts
+- T-Shirts
+- Blouses
+- Tunics
+- Trousers
+- Pants
+- Jeans
+- Skirts
+- Suits
+- Co-ords
+- Abayas
+- Hijabs
+- Shawls
+- Sweaters
+- Hoodies
+- Jackets
+- Coats
+- Nightwear
+- Activewear
+- Formal Wear
+- Casual Wear
+- Traditional Wear
+- Shoes
+- Bags
+- Watches
+- Jewelry
+- Accessories
+
+MEN
+
+- Clothing
+- T-Shirts
+- Shirts
+- Polo Shirts
+- Jeans
+- Trousers
+- Pants
+- Chinos
+- Suits
+- Blazers
+- Waistcoats
+- Shalwar Kameez
+- Kurta
+- Jackets
+- Co-ords
+- Sweaters
+- Hoodies
+- Coats
+- Nightwear
+- Activewear
+- Formal Wear
+- Casual Wear
+- Traditional Wear
+- Shoes
+- Sneakers
+- Sandals
+- Watches
+- Wallets
+- Bags
+- Belts
+- Sunglasses
+- Accessories
+
+KIDS
+
+- Boys
+- Girls
+- Baby
+- Clothing
+- T-Shirts
+- Shirts
+- Dresses
+- Jeans
+- Trousers
+- Suits
+- School Wear
+- Sleepwear
+- Shoes
+- Toys
+- Accessories
+- Kids Essentials
+
+SHOES
+
+- Men's Shoes
+- Women's Shoes
+- Kids' Shoes
+- Sneakers
+- Sports Shoes
+- Trainers
+- Formal Shoes
+- Casual Shoes
+- Loafers
+- Boots
+- Sandals
+- Slippers
+- Heels
+- Flats
+
+BEAUTY & COSMETICS
+
+- Makeup
+- Lipstick
+- Foundation
+- Concealer
+- Blush
+- Eyeshadow
+- Mascara
+- Eyeliner
+- Skincare
+- Face Care
+- Haircare
+- Fragrances
+- Perfumes
+- Beauty Tools
+- Beauty Accessories
+
+For cosmetics, NEVER invent ingredients, medical claims, certifications, benefits or product claims.
+
+Only display information actually provided for the product.
+
+BAGS
+
+- Handbags
+- Shoulder Bags
+- Crossbody Bags
+- Tote Bags
+- Clutches
+- Backpacks
+- Laptop Bags
+- Travel Bags
+- Wallets
+- Purses
+
+WATCHES
+
+- Men's Watches
+- Women's Watches
+- Smart Watches
+- Classic Watches
+- Sport Watches
+- Casual Watches
+
+ACCESSORIES
+
+- Jewelry
+- Rings
+- Earrings
+- Necklaces
+- Bracelets
+- Belts
+- Sunglasses
+- Caps
+- Hats
+- Scarves
+- Wallets
+- Hair Accessories
+- Fashion Accessories
+
+HOME & LIFESTYLE
+
+Include expandable categories such as:
+
+- Home Decor
+- Kitchen
+- Bedding
+- Storage
+- Lighting
+- Home Accessories
+- Lifestyle Products
+- Organization
+- Travel Essentials
+- Everyday Essentials
+- Other suitable future categories
+
+The architecture must allow completely new departments and categories to be added later.
+
+---
+
+6. COLLECTION SYSTEM
+
+Create an independent dynamic collection system.
+
+Support:
+
+- New Arrivals
+- Best Sellers
+- Trending
+- Featured
+- Flash Deals
+- Deals of the Day
+- Seasonal Collections
+- Sale
+- Premium Collection
+- New Designs
+- Recommended
+- Staff Picks
+- Limited Drops
+- Category Collections
+- Festival Collections
+- Special Offers
+- Clearance
+- Editor's Picks
+
+The owner must be able to create additional collections later.
+
+Collections must dynamically retrieve products according to their assigned relationships/rules.
+
+---
+
+7. HOMEPAGE
+
+Create a premium, product-rich ecommerce homepage.
+
+The homepage should immediately communicate:
+
+ALI AVENUE — Fashion • Beauty • Lifestyle & More
+
+Include:
+
+1. Announcement bar
+2. Premium header
+3. ALI AVENUE logo
+4. Search
+5. Account
+6. Wishlist
+7. Cart
+8. Main navigation
+9. Hero banner
+10. Primary CTA
+11. Shop Now
+12. Explore Collections
+13. Main Categories
+14. Popular Categories
+15. Flash Deals
+16. Deals of the Day
+17. New Arrivals
+18. Best Sellers
+19. Trending Products
+20. Recommended Products
+21. Women's Collection
+22. Men's Collection
+23. Kids Collection
+24. Shoes
+25. Beauty & Cosmetics
+26. Bags
+27. Watches
+28. Accessories
+29. Home & Lifestyle
+30. Featured Collections
+31. Promotional banner sections
+32. Journal
+33. Customer service/trust section
+34. Newsletter/signup area where supported
+35. Footer
+
+Every major product section must contain multiple products.
+
+Every section must have:
+
+View All
+
+leading to the appropriate complete collection/category.
+
+Do not create excessive empty decorative areas.
+
+---
+
+8. PRODUCT CARD
+
+Every product card should support:
+
+- Product image
+- Secondary image on hover where appropriate
+- Product name
+- Brand where applicable
+- Current price
+- Original price
+- Discount
+- Rating
+- Review count
+- Color indicators
+- Size indicators where appropriate
+- Stock status
+- Sale badge
+- New badge
+- Wishlist
+- Add to Cart
+- Quick View where supported
+- Buy Now where appropriate
+
+Buttons must work.
+
+---
+
+9. PRODUCT DETAIL PAGE
+
+Create a complete professional ecommerce product page.
+
+Include:
+
+- Breadcrumbs
+- Product gallery
+- Main image
+- Thumbnail gallery
+- Multiple images
+- Image switching
+- Zoom where supported
+- Product video where available
+- Product name
+- Brand
+- Rating/reviews
+- SKU
+- Price
+- Original price
+- Discount
+- Availability
+- Stock status
+- Size selector
+- Color selector
+- Shade selector
+- Variant selector
+- Quantity selector
+- Add to Cart
+- Buy Now
+- Wishlist
+- Share where appropriate
+
+Below:
+
+- Description
+- Product details
+- Specifications
+- Materials where actually provided
+- Size guide where applicable
+- Shipping information
+- Return information
+- Reviews
+- Related products
+- Frequently bought together where supported
+- Recommended products
+
+For cosmetics:
+
+The customer must select required shade/color/variant before adding to cart.
+
+The selected configuration must remain attached to:
+
+Cart → Checkout → Order
+
+---
+
+10. SEARCH
+
+Create global catalog search.
+
+Search across:
+
+- Product name
+- SKU
+- Category
+- Subcategory
+- Collection
+- Brand
+- Tags
+- Keywords
+
+Support:
+
+- Search results
+- Result count
+- Search suggestions where supported
+- Clear search
+- No-results state
+- Mobile search
+- Search query persistence
+- Relevant result ranking
+
+Search must operate against the centralized catalog.
+
+---
+
+11. FILTERS
+
+Support:
+
+- Category
+- Subcategory
+- Collection
+- Price
+- Size
+- Color
+- Shade
+- Availability
+- Discount
+- Brand
+- Rating
+- Product type
+
+Filters must actually update the displayed results.
+
+Provide a clear/reset filters option.
+
+Mobile filters should open in a clean drawer/modal.
+
+---
+
+12. SORTING
+
+Support:
+
+- Recommended
+- Newest
+- Best Selling
+- Trending
+- Price Low to High
+- Price High to Low
+- Highest Rated
+- Discount
+
+Sorting must actually change product order.
+
+---
+
+13. WISHLIST
+
+Create a functional wishlist.
+
+Customers can:
+
+- Add
+- Remove
+- View
+- Move to cart
+
+Support persistent wishlist where the platform/backend permits.
+
+Create a professional empty wishlist state.
+
+---
+
+14. CART
+
+Create a complete functional cart.
+
+Support:
+
+- Add product
+- Remove product
+- Increase quantity
+- Decrease quantity
+- Variant display
+- Size display
+- Color display
+- Shade display
+- SKU
+- Price
+- Discount
+- Subtotal
+- Shipping
+- Final total
+- Continue Shopping
+- Proceed to Checkout
+
+Cart calculations must be accurate.
+
+Do not allow quantities beyond available stock.
+
+Out-of-stock items must not be purchasable.
+
+---
+
+15. CHECKOUT
+
+Create a clean mobile-first checkout.
+
+Collect:
+
+- Full name
+- Phone number
+- Email
+- Complete address
+- City
+- Province
+- Postal code where appropriate
+- Delivery notes/order notes
+
+Display:
+
+- Product
+- Quantity
+- Selected variant
+- Price
+- Discount
+- Shipping
+- Final total
+
+Include clear validation.
+
+Prevent submission when required information is missing or invalid.
+
+---
+
+16. PAYMENT METHODS
+
+Support the intended Pakistan ecommerce structure:
+
+Cash on Delivery
+
+EasyPaisa
+
+JazzCash
+
+Bank Transfer
+
+Payment methods must be configurable.
+
+For manual payments, provide appropriate instructions and transaction/reference fields.
+
+NEVER claim that an online payment has succeeded unless an actual verified payment gateway/API confirms it.
+
+Design checkout so additional gateways can be integrated later without rebuilding the checkout architecture.
+
+Potential future support:
+
+- Card payments
+- Additional digital wallets
+- Other regional gateways
+
+---
+
+17. SHIPPING SYSTEM
+
+Create a scalable shipping architecture.
+
+Support:
+
+- Shipping method
+- Shipping fee
+- Free shipping threshold
+- City/region rules where supported
+- Delivery estimate
+- Shipping status
+- Order-specific shipping information
+
+Allow store settings to control shipping configuration.
+
+Do not hardcode shipping prices throughout the UI.
+
+---
+
+18. ORDER SYSTEM
+
+Create a proper order data structure.
+
+Every order should contain:
+
+- Unique order number
+- Customer ID where accounts are supported
+- Customer name
+- Phone
+- Email
+- Delivery address
+- City
+- Province
+- Postal code
+- Products
+- Quantity
+- Selected variants
+- SKU
+- Unit price
+- Discount
+- Shipping
+- Total
+- Payment method
+- Payment status
+- Reference/transaction information where applicable
+- Order status
+- Order date
+- Updated date
+
+Orders must preserve the exact variant selected at purchase time.
+
+---
+
+19. ORDER STATUS
+
+Support:
+
+Order Placed → Order Confirmed → Processing → Packed → Shipped → Out for Delivery → Delivered
+
+Also:
+
+- Cancelled
+- Returned
+- Failed
+- Payment Pending
+- Refund Pending
+- Refunded
+
+Create a clear visual timeline.
+
+---
+
+20. TRACK ORDER
+
+Create a dedicated Track Order page.
+
+Customer can enter:
+
+- Order number
+- Phone number or supported verification
+
+Display the actual corresponding order status where real order data is available.
+
+If the order cannot be found:
+
+show a professional error state.
+
+Never show fake order information.
+
+---
+
+21. CUSTOMER ACCOUNT
+
+Where supported by the platform, create customer accounts.
+
+Include:
+
+- Sign Up
+- Login
+- Logout
+- Forgot Password
+- Profile
+- Saved addresses
+- Order history
+- Order details
+- Wishlist
+- Account settings
+
+Customers must only access their own data.
+
+Do not expose another customer's order information.
+
+---
+
+22. PRODUCT REVIEWS
+
+Where supported, create a review system.
+
+Support:
+
+- Rating
+- Review text
+- Customer name/display name
+- Review date
+- Product association
+
+Prevent obviously invalid review submissions.
+
+Display review count and average rating.
+
+Do not fabricate customer reviews.
+
+If no real reviews exist, do not pretend that reviews exist.
+
+---
+
+23. INVENTORY
+
+Support:
+
+- In Stock
+- Low Stock
+- Out of Stock
+
+Track stock at product/variant level where applicable.
+
+For example:
+
+Black / Medium = 5
+
+Black / Large = 0
+
+White / Medium = 8
+
+Out-of-stock variants cannot be purchased.
+
+Low-stock variants should display an appropriate message.
+
+Orders should logically reduce inventory when the actual order is created according to the backend/platform capabilities.
+
+Avoid overselling where transactional inventory control is available.
+
+---
+
+24. DEALS AND PROMOTIONS
+
+Support:
+
+- Flash Deals
+- Deals of the Day
+- Sale products
+- Promotional campaigns
+- Discount percentages
+- Fixed discounts
+- Optional coupon codes
+- Start date
+- End date
+- Countdown timer
+
+Countdowns must calculate correctly.
+
+Expired promotions must show an expired state or automatically stop being active.
+
+Do not display inaccurate discounts.
+
+---
+
+25. COUPON SYSTEM
+
+Where supported, create a scalable coupon structure.
+
+Support:
+
+- Coupon code
+- Percentage discount
+- Fixed discount
+- Minimum order value
+- Maximum discount
+- Start date
+- Expiry date
+- Usage limit
+- Per-customer limit
+- Applicable categories/collections/products
+- Active/inactive state
+
+Invalid or expired coupons must be rejected.
+
+---
+
+26. NEW ARRIVALS
+
+Create a proper New Arrivals system.
+
+A product marked as New Arrival should automatically appear in:
+
+- New Arrivals collection
+- Relevant category
+- Search
+- Homepage New Arrivals section
+
+Older products must not disappear simply because newer products are added.
+
+---
+
+27. RECOMMENDATIONS
+
+Create dynamic recommendation areas where supported.
+
+Examples:
+
+- Related Products
+- You May Also Like
+- Recently Viewed
+- Similar Products
+- Frequently Bought Together
+- Recommended For You
+
+Recommendations must use the centralized catalog.
+
+Do not recommend unavailable products where possible.
+
+---
+
+28. JOURNAL
+
+Keep the ALI AVENUE Journal.
+
+Support:
+
+- Article cards
+- Featured image
+- Title
+- Excerpt
+- Date
+- Author where applicable
+- Article page
+- Related articles
+- Categories/tags
+
+Cards must be clickable.
+
+Do not fill the Journal with fake factual claims.
+
+---
+
+29. WHATSAPP
+
+Keep a floating WhatsApp button.
+
+The WhatsApp contact must be configurable through store settings.
+
+Do not hardcode an invalid fake number.
+
+Where supported, create contextual WhatsApp messages such as:
+
+- General inquiry
+- Product inquiry
+- Order inquiry
+
+The link must be constructed correctly.
+
+---
+
+30. HEADER
+
+Create a professional ecommerce header.
+
+Desktop:
+
+- Logo
+- Search
+- Categories
+- Navigation
+- Account
+- Wishlist
+- Cart
+
+Mobile:
+
+- Menu
+- Logo
+- Search
+- Wishlist
+- Cart
+
+Navigation must work.
+
+No dead buttons.
+
+---
+
+31. MOBILE NAVIGATION
+
+Create a proper mobile navigation drawer/menu.
+
+Support expandable categories:
+
+Women
+Men
+Kids
+Shoes
+Beauty & Cosmetics
+Bags
+Watches
+Accessories
+Home & Lifestyle
+
+Subcategories should be accessible without overwhelming the screen.
+
+---
+
+32. FOOTER
+
+Create a premium footer.
+
+ALI AVENUE
+
+Include:
+
+- About Us
+- Contact Us
+- FAQ
+- Shipping & Delivery
+- Returns & Exchanges
+- Track Order
+- Privacy Policy
+- Terms & Conditions
+
+Also:
+
+- Contact information
+- WhatsApp
+- Social links
+- Payment methods
+- Customer support information
+
+Contact information must be configurable.
+
+NEVER display:
+
+"[BUSINESS EMAIL]"
+
+"[PHONE NUMBER]"
+
+"[BUSINESS ADDRESS]"
+
+or any unfinished placeholder in the final public website.
+
+If information is not configured, use a clean non-deceptive alternative rather than exposing placeholders.
+
+---
+
+33. FAVICON AND BRANDING
+
+Create a professional ALI AVENUE favicon.
+
+Style:
+
+AA / ALI AVENUE
+
+Clean, premium, recognizable at small sizes.
+
+Configure correctly for:
+
+- Browser tab
+- Bookmark
+- Mobile shortcut where supported
+
+---
+
+34. VISUAL DESIGN SYSTEM
+
+Brand personality:
+
+- Modern
+- Elegant
+- Premium
+- Approachable
+- Trustworthy
+- Fashionable
+- Clean
+- Professional
+- Convenient
+
+Color System
+
+Primary:
+
+Deep Charcoal — #171717
+
+Primary Background:
+
+Warm Ivory — #FAF9F6
+
+Secondary Background:
+
+Soft Beige — #F1EEE8
+
+Premium Accent:
+
+Muted Champagne — #B89B5E
+
+Primary Text:
+
+Dark Charcoal — #222222
+
+Secondary Text:
+
+Neutral Grey — #6B6B6B
+
+Borders:
+
+Very Light Neutral Grey — #E5E2DC
+
+Sale:
+
+#B42318
+
+Success:
+
+#2E7D5B
+
+Use approximately:
+
+70% neutral backgrounds
+20% dark/charcoal elements
+5–10% accent
+
+Do not overuse the accent color.
+
+---
+
+35. TYPOGRAPHY
+
+Use highly readable ecommerce typography.
+
+Preferred:
+
+- Inter
+- Roboto
+- Arial
+- Modern system sans-serif
+
+Avoid:
+
+- Decorative fonts
+- Difficult fonts
+- Excessively thin text
+- Poor contrast
+- Unnecessary typography variations
+
+Maintain a clear hierarchy for:
+
+- Navigation
+- Headings
+- Product names
+- Prices
+- Buttons
+- Descriptions
+- Checkout
+- Footer
+
+---
+
+36. PRODUCT IMAGE SYSTEM
+
+Product photography should be presented professionally.
+
+Support:
+
+- Multiple product images
+- Consistent image containers
+- Responsive images
+- Lazy loading where appropriate
+- Proper aspect ratios
+- Broken-image fallback
+- Alt text
+
+Never allow broken image icons to dominate the store.
+
+Do not invent product photography claims.
+
+---
+
+37. SEO
+
+Build SEO-ready architecture.
+
+Support:
+
+- Clean URLs
+- Product slugs
+- Category slugs
+- Collection slugs
+- Article slugs
+- Page titles
+- Meta descriptions
+- Open Graph metadata where supported
+- Structured data/schema where supported
+- Product structured data where appropriate
+- Breadcrum
